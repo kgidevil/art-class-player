@@ -64,3 +64,12 @@ An iPad-first visual reference player for senior adult drawing classes in Cheong
 
 - ART 3B: user 13/13, CI build/Windows passed; Pages blocked.
 - ART 4A: v1.0.0-rc.1 backup/restore, transfer guide, performance and UI hardening; release gates pending.
+
+## 공동 개발 및 후속 검증 — 2026-11-30
+기존 단계별 기록은 보존합니다. 최신 ART 5F 상태는 [PROJECT_STATE](docs/collaboration/PROJECT_STATE.md), 이후 후보는 [TASKS](docs/collaboration/TASKS.md)에서 관리합니다.
+
+- ART COLLAB 0B: 독립 작업공간, 공통 규칙, 상호 리뷰 및 검증 인계 기반 구축.
+- ART PERF 1A/1B/1C: Antigravity 제안의 미검증 후보. 성능 병목이나 결함이 확정된 것이 아니며 측정·재현 후 범위를 결정합니다.
+- ART RELEASE 1A: 남아 있는 실기기 출시 검증. 기존 시뮬레이션/브라우저 결과로 대체하지 않습니다.
+
+현재 공동 개발 정책은 AGENTS.md에만 정의하며 이 로드맵은 작업 승인이나 출시 승인이 아닙니다.

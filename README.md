@@ -52,3 +52,8 @@ ART 2D-1: 프로그램 시간 입력은 분 단위(0.5분 = 30초)이며 빠른 
 
 ## ART 4A: v1.0.0 출시 후보
 백업 및 복원에서 원본 사진·설정·기록을 .saibackup 파일로 저장하고 다른 기기에서 검증 후 전체 교체할 수 있습니다. [사용·iPad 이전·실기기 검증 안내](docs/USER-GUIDE.md) · [기술 범위와 제한](docs/ART-4A.md). 정식 출시는 실제 배포 및 실기기 확인 후 결정합니다.
+
+## 공동 개발 안내 — ART COLLAB 0B
+이 문서의 앞부분은 단계별 개발 당시 기록을 보존합니다. 현재 앱 기준은 ART 5F이며 최신 상태와 남은 검증은 [PROJECT_STATE](docs/collaboration/PROJECT_STATE.md)를 확인하세요.
+
+[공통 개발 규칙](AGENTS.md) → [작업·리뷰 절차](docs/collaboration/PROTOCOL.md) → [작업 목록](docs/collaboration/TASKS.md) → [인계](docs/collaboration/HANDOFF.md). Gemini/Antigravity 시작점은 [GEMINI.md](GEMINI.md)입니다. 이번 작업은 공동 개발 문서 구축이며 앱 기능을 변경하지 않습니다.
