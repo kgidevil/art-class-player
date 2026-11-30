@@ -6,13 +6,13 @@
 
 | ID | 상태 | 담당 AI | 독립 리뷰 AI | 브랜치 / 기준 |
 | --- | --- | --- | --- | --- |
-| ART COLLAB 0B | 로컬 검증 완료, review 준비 | GPT/Codex | Gemini/Antigravity (대기) | `art-collab-0b-foundation` / `ffebce3702de8eff224c1f059ff55acd8620eca1` |
+| ART COLLAB 0B | review / 독립 리뷰 대기 | GPT/Codex | Gemini/Antigravity (대기) | `art-collab-0b-foundation` / `ffebce3702de8eff224c1f059ff55acd8620eca1` |
 
 - 범위: 기존 사용자 파일을 보존하는 main 동기화, 협업 문서, 검증 및 task branch push/검토용 PR.
 - 제외: 앱 기능·디자인·포매팅·의존성·CI 변경, 성능 후보 구현, main push/merge, 배포.
 - Worktree: `D:\codex\art-class-player-worktrees\art-collab-0b-foundation`.
-- 파일 점유: GPT/Codex가 AGENTS.md, README.md, ROADMAP.md, GEMINI.md, .agents/rules/art-collaboration.md, docs/collaboration/의 이번 신규 문서만 작성. 기존 개발 기록과 앱 파일은 읽기 전용.
-- 조정 담당자: 이번 작성은 GPT/Codex. 종료 후 점유 상태와 후속 리뷰 위치는 HANDOFF에 기록.
+- 실제 작성 파일: AGENTS.md, README.md, ROADMAP.md, GEMINI.md, .agents/rules/art-collaboration.md, docs/collaboration/의 이번 신규 문서. 기존 개발 기록과 앱 파일은 변경하지 않았다. 점유 해제와 다음 작성자의 등록 조건은 HANDOFF에 기록했다.
+- 조정 담당자: 이번 작성은 GPT/Codex, 다음 단계는 Gemini/Antigravity 독립 리뷰. 구현 커밋 acac5a8과 [Draft PR #8](https://github.com/kgidevil/art-class-player/pull/8)을 참조한다. 검토 대상은 인계 갱신 커밋을 포함한 PR 최신 head다.
 - 작업 head / PR / 최종 검증: [HANDOFF](HANDOFF.md), [검증 보고서](reports/ART-COLLAB-0B-validation.md). Issue는 아직 생성하지 않았으며, 이 작업은 사용자 요청과 PR로 추적한다.
 
 ## 미검증 개선 후보

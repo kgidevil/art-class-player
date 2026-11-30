@@ -10,10 +10,11 @@
 - 원래 로컬: `853aaa572149733b885e47533fdc42e94c0f72ac`; 94개 커밋 fast-forward 완료.
 - 브랜치: `art-collab-0b-foundation`.
 - 작성 Worktree: `D:\codex\art-class-player-worktrees\art-collab-0b-foundation`.
-- 구현 head / PR: 로컬 문서 검증 후 커밋 및 Draft PR 생성 예정. 생성 후 이 항목을 갱신한다.
+- 문서 구현 커밋: `acac5a84cadc00c6206a6641527ec48e04a731ce`. 이후 인계·검증 결과만 갱신하는 문서 커밋을 포함한 최종 head는 [Draft PR #8](https://github.com/kgidevil/art-class-player/pull/8)의 head SHA로 확인한다.
+- PR: https://github.com/kgidevil/art-class-player/pull/8 — open / Draft / unmerged.
 - 범위: 협업 문서와 진입점만. 기존 README/ROADMAP/AGENTS 본문 보존, 앱·테스트·CI·카탈로그 변경 없음.
-- 검증: [검증 보고서](reports/ART-COLLAB-0B-validation.md). TypeScript, 단위 23, 콘텐츠 6, PWA 빌드, 카탈로그, audit, Chromium 22 통과. 문서 13개/상대 링크 62개/기존 비변경 파일 64개 및 원문 보존 검사도 통과. 원격 CI는 PR 생성 후 확인.
-- 점유: GPT/Codex가 공용 협업 문서 최종 기록 중. 완료 후 해제 상태를 이 문서에 갱신한다.
+- 검증: [검증 보고서](reports/ART-COLLAB-0B-validation.md). TypeScript, 단위 23, 콘텐츠 6, PWA 빌드, 카탈로그, audit, Chromium 22 통과. 문서 13개/상대 링크 62개/기존 비변경 파일 64개 및 원문 보존 검사도 통과. 구현 커밋의 [원격 CI 46376750427](https://github.com/kgidevil/art-class-player/actions/runs/46376750427)도 build/windows-browser 성공, deploy skipped. 이후 문서 커밋의 결과는 PR Checks와 최종 완료 보고를 확인한다.
+- 점유: GPT/Codex의 문서 작성은 종료한다. 이 인계 커밋 push 후 공용 문서 점유를 해제하며, 다음 작성자는 PROTOCOL에 따라 점유를 등록한다. 독립 리뷰어는 저자 Worktree를 수정하지 않는다.
 
 ## 보존된 로컬 파일
 

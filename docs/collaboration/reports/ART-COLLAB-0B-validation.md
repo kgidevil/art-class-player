@@ -41,7 +41,7 @@ Windows PowerShell, Git 2.55.0.windows.3. 기본 Node는 24.20.0이지만 실제
 | Chromium 설치 재시도 | node node_modules/@playwright/test/cli.js install chromium | PASS, 같은 로컬 Playwright CLI 직접 호출, exit 0 |
 | 브라우저 회귀 | npm run test:e2e -- --output=D:/codex/art-class-player-backups/art-collab-0b-20261130/validation/playwright-results --reporter=line | PASS, 22/22, 40.1초, exit 0. CI=true로 새 preview 서버 사용 |
 | 문서·범위 검사 | 상대 링크·원문 보존·blob·diff·정책 대조 | PASS: 문서 13개, 상대 링크 62개, 기존 파일 64개 blob 동일, 기존 문서 3개 원문 유지, git diff --check 성공 |
-| 원격 PR CI | PR 생성 후 해당 head 확인 | 실행 예정, PASS 아님 |
+| 원격 PR CI | 구현 커밋 acac5a84cadc00c6206a6641527ec48e04a731ce / run 46376750427 | PASS: build 및 windows-browser 성공; deploy skipped. 이후 문서 커밋은 PR Checks에서 별도 확인 |
 | Gemini/Antigravity 독립 리뷰 | 상대 AI의 별도 리뷰 | NOT RUN |
 | iPad/HDMI/실시간 3시간/실기기 백업 이전 | 사용자 장비 확인 | NOT RUN / PENDING USER |
 
@@ -59,4 +59,4 @@ npm 설치 중 esbuild postinstall의 allowScripts 미등록 경고가 있었지
 
 기존 문서 3개(AGENTS/README/ROADMAP)에 섹션만 추가한다. GEMINI, Antigravity 참조 규칙, 공동 개발 문서 6개와 reports 안내/이 보고서를 신규 작성한다. 앱 기능 개선 후보는 TASKS에만 기록한다.
 
-문서 구조 검사 결과는 validation/docs-check.json에 기록했다. 자체 의미 검토에서 C01–C12와 절차/상태/후보/인계의 충돌을 발견하지 못했다. 원문 유지와 과거 기록의 현재 승인 효력, 생성 lockfile의 구분, main 자동 배포 및 정기 발행의 한계를 대조했다. 이는 상대 AI의 독립 리뷰가 아니다. PR 링크/원격 CI 및 작성 종료 상태는 이후 갱신한다. 사용자 main 통합·배포 승인은 아직 없으며 이 보고서는 승인을 대신하지 않는다.
+문서 구조 검사 결과는 validation/docs-check.json에 기록했다. 작업 Worktree에서 `node D:/codex/art-class-player-backups/art-collab-0b-20261130/validation/verify-docs.mjs`로 재검사할 수 있고 `git diff --check ffebce3702de8eff224c1f059ff55acd8620eca1 HEAD`로 커밋 diff를 확인했다. 자체 의미 검토에서 C01–C12와 절차/상태/후보/인계의 충돌을 발견하지 못했다. 원문 유지와 과거 기록의 현재 승인 효력, 생성 lockfile의 구분, main 자동 배포 및 정기 발행의 한계를 대조했다. 이는 상대 AI의 독립 리뷰가 아니다. [Draft PR #8](https://github.com/kgidevil/art-class-player/pull/8)을 생성했고 [구현 커밋 CI](https://github.com/kgidevil/art-class-player/actions/runs/46376750427)의 build/windows-browser 성공 및 deploy skipped를 확인했다. 이 결과·인계 기록을 담는 후속 문서 커밋은 앱 소스를 바꾸지 않으며, 해당 최종 head의 CI는 PR Checks와 완료 보고에서 별도 확인한다. 문서 작성 종료와 점유 해제는 HANDOFF에 기록했다. 사용자 main 통합·배포 승인은 아직 없으며 이 보고서는 승인을 대신하지 않는다.
