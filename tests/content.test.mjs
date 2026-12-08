@@ -15,7 +15,7 @@ test('live API tracking query does not alter original identity',()=>{checkLive(i
 
 function generatedFixture(bytes){
  const sha256=digest(bytes),id='ai-fixture'
- const path='public/content/generated/'+id+'-'+sha256+'.webp'
+ const path='content/generated-assets/'+id+'-'+sha256+'.webp'
  return {...item,id,kind:'generated',author:'SAI COMPANY · AI 생성',generator:'ChatGPT',publicationApproved:true,license:'SAI-AI-GENERATED',sha256,source:'https://github.com/kgidevil/art-class-player/blob/main/'+path,image:'https://raw.githubusercontent.com/kgidevil/art-class-player/main/'+path,review:{...item.review,width:800,height:1200}}
 }
 test('generated WebP with matching approval, dimensions and hash accepted alongside Commons',async()=>{
