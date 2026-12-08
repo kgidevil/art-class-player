@@ -7,7 +7,7 @@ export const generatedLicense='SAI-AI-GENERATED'
 function validateGenerated(i:CatalogItem){
  const r=i.review
  if(!/^ai-[a-z0-9-]{1,77}$/.test(i.id)||!i.sha256||!/^[a-f0-9]{64}$/.test(i.sha256)||i.license!==generatedLicense||i.author!=='SAI COMPANY · AI 생성'||i.generator!=='ChatGPT'||i.publicationApproved!==true||!r||r.visual!==true||!/^\d{4}-\d{2}-\d{2}$/.test(r.date)||typeof r.note!=='string'||r.note.trim().length<5||!Number.isInteger(r.width)||!Number.isInteger(r.height)||Math.min(r.width,r.height)<800||Math.max(r.width,r.height)<1200)throw Error('Invalid generated metadata')
- const path='public/content/generated/'+i.id+'-'+i.sha256+'.webp'
+ const path='content/generated-assets/'+i.id+'-'+i.sha256+'.webp'
  if(i.image!=='https://raw.githubusercontent.com/kgidevil/art-class-player/main/'+path||i.source!=='https://github.com/kgidevil/art-class-player/blob/main/'+path)throw Error('Invalid generated source')
 }
 export function validateCatalog(value:unknown):Catalog {
