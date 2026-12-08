@@ -15,7 +15,7 @@ export function validateCatalog(value:unknown):Catalog {
  if(!v||v.schema!==1||!Number.isSafeInteger(v.version)||v.version<1||!/^\d{4}-\d{2}-\d{2}$/.test(v.updated)||!Array.isArray(v.items)||v.items.length>5000)throw Error('Invalid catalog')
  const ids=new Set<string>()
  for(const i of v.items){
-  if(!i||!['id','title','category','tag','level','author','license','source','image','added'].every(k=>typeof i[k as keyof CatalogItem]==='string'&&i[k as keyof CatalogItem].length>0))throw Error('Invalid item')
+  if(!i||!(['id','title','category','tag','level','author','license','source','image','added'] as const).every(k=>typeof i[k]==='string'&&i[k].trim().length>0))throw Error('Invalid item')
   if(!/^[a-z0-9-]{1,80}$/.test(i.id)||ids.has(i.id)||!categories.some(c=>c===i.category)||!levels.some(l=>l===i.level)||!/^\d{4}-\d{2}-\d{2}$/.test(i.added))throw Error('Invalid metadata')
   if(i.kind==='generated')validateGenerated(i)
   else{
