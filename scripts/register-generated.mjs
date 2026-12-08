@@ -46,6 +46,7 @@ export async function register(stagingDir,approvalFile,outputDir,{repoDir=root}=
   generatedPath(i);byId.set(i.id,i)
  }
  const entries=[],seen=new Set()
+ let totalBytes=0
  for(const a of approvals.items){
   review(a)
   if(seen.has(a.id))throw Error('duplicate approval ID')
@@ -57,6 +58,8 @@ export async function register(stagingDir,approvalFile,outputDir,{repoDir=root}=
   const i={id:c.id,title:a.title.trim(),category:c.category,tag:a.tag.trim(),level:c.level,author:c.author,generator:c.generator,kind:c.kind,license:c.license,publicationApproved:true,source:c.source,image:c.image,added:a.date,sha256:c.sha256,review:{date:a.date,visual:true,note:a.note.trim(),width:c.review.width,height:c.review.height}}
   checkItem(i,true)
   const path=generatedPath(i),bytes=await readImage(resolve(staging,basename(path)))
+  totalBytes+=bytes.length
+  if(totalBytes>128*1024*1024)throw Error('registration package exceeds 128 MiB; split batch')
   const decoder=sharp(bytes,{limitInputPixels:80000000,failOn:'error'})
   checkGeneratedBytes(i,bytes,await decoder.metadata())
   await decoder.resize(64,64,{fit:'inside'}).png().toBuffer()
