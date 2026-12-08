@@ -5,7 +5,7 @@ on:
     paths:
       - 'content/approved.json'
       - 'content/generated.json'
-      - 'public/content/generated/**'
+      - 'content/generated-assets/**'
       - 'scripts/check-content.mjs'
       - 'scripts/content-core.mjs'
       - 'scripts/publish-content.mjs'
