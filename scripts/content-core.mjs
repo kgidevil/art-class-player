@@ -5,7 +5,7 @@ const levels=['기초','중급','고급']
 const date=/^\d{4}-\d{2}-\d{2}$/
 export const maxBytes=25*1024*1024
 export const generatedLicense='SAI-AI-GENERATED'
-const generatedRoot='public/content/generated/'
+const generatedRoot='content/generated-assets/'
 const generatedSource='https://github.com/kgidevil/art-class-player/blob/main/'
 const generatedImage='https://raw.githubusercontent.com/kgidevil/art-class-player/main/'
 export function generatedPath(i){
