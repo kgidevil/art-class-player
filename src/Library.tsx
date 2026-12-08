@@ -2,6 +2,7 @@ import {useEffect,useRef,useState} from 'react'
 import {categories,levels,licenses,readCatalog,fetchCatalog} from './catalog'
 import type {CatalogItem} from './catalog'
 export function Credits({item}:{item:CatalogItem}){
+ if(item.kind==='generated')return <span className="credits"><a href={item.source} target="_blank" rel="noreferrer">SAI COMPANY · AI 생성 자료</a> · ChatGPT · 수업용 최적화 이미지</span>
  return <span className="credits"><a href={item.source} target="_blank" rel="noreferrer">{item.author} · 원본 출처</a> · <a href={licenses[item.license]} target="_blank" rel="noreferrer">{item.license}</a> · 원본 파일 그대로</span>
 }
 const AUTO='sai.catalog.auto.v1',FAV='sai.catalog.favorites.v1'
