@@ -4,6 +4,9 @@ on:
     branches: [main]
     paths:
       - 'content/approved.json'
+      - 'content/generated.json'
+      - 'content/generated-assets/**'
+      - 'scripts/check-content.mjs'
       - 'scripts/content-core.mjs'
       - 'scripts/publish-content.mjs'
       - '.github/workflows/content.yml'

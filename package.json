@@ -9,7 +9,9 @@
     "preview": "vite preview --host 0.0.0.0",
     "test": "node --experimental-strip-types --test tests/*.test.ts",
     "test:e2e": "playwright test",
-    "test:content": "node --test tests/content.test.mjs",
+    "test:content": "node --test tests/content.test.mjs tests/prepare-generated.test.mjs tests/register-generated.test.mjs",
+    "content:prepare": "node scripts/prepare-generated.mjs",
+    "content:register": "node scripts/register-generated.mjs",
     "content:check": "node scripts/check-content.mjs",
     "content:publish": "node scripts/publish-content.mjs"
   },
