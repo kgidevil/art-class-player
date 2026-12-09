@@ -41,3 +41,6 @@ npm run content:register -- "D:\SAI\croquis-staging" "D:\SAI\approval.json" "D:\
 적용은 승인된 별도 등록 작업 브랜치에서만 수행한다. 최신 원격 기준을 확인하고 큐 SHA-256 및 카탈로그 버전을 대조한 후 변경되었으면 패키지를 재생성한다. 승인된 파일만 복사하여 npm run content:check 및 테스트를 실행하고 작업 branch에 commit/push 및 Draft PR을 생성한다. 이 도구 자체는 git, push, merge, workflow dispatch, 배포, 큐 원본 수정, 실제 이미지 업로드를 수행하지 않는다. 출력 중 I/O 오류가 발생하면 불완전한 패키지를 사용하지 않는다. 3D에서 실제 10장 및 ChatGPT→등록 전달 실증을 한다.
 
 3A/3B/3C 리뷰와 통합 승인, 새 앱 배포·기기 적용이 선행되어야 생성 항목을 main에 게시할 수 있다.
+
+## 2026-12-09 운영 변경 — C13
+승인 manifest의 approvalRef에는 사용자 상시 공급 승인 결정의 정확한 기록을 사용할 수 있다. 자료별 실제 생성 출처·시각·권리 검토와 바이트 일치는 여전히 필요하다. 매번 별도 사용자 승인서 작성이나 Gemini 검토는 필요하지 않다. 앱 및 검증 코드 변경은 별개 개발 업무다. 최초 호환 Pages 배포 성공 이후 기존 publisher를 통해 공급한다. Windows나 ZIP 조작을 사용자에게 요구하지 않는다.
