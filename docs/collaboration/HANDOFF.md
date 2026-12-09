@@ -64,3 +64,6 @@ git -C D:/codex/art-class-player worktree add --detach D:/codex/art-class-player
 3. main 통합 승인 및 현재 CI가 유발하는 Pages 배포 승인: 대기. main merge/push/배포 수행하지 않음.
 4. 기존 정기 content workflow의 main 직접 push, 저장소 보호 설정의 강제력, lockfile 장기 정책은 별도 운영 검토 사항. 이번 범위에서는 설정 변경 없음.
 5. 후보 구현은 별도 작업 범위와 담당 배정 후 진행. 파일별 후보와 근거는 TASKS 참조.
+
+## ART CONTENT 3E 인계 — 2026-12-09
+사용자 승인으로 3A~3D PR #17 (head 33269efbe7b4ad45d78e6f5fdc0f620d7845e976, CI 48191234781 success)을 main에 통합했다(9e1afe52818c670241cdb03652b805b1017249fb). 독립 교차 검토는 사용자 예외로 미실행이며 iPad 검증은 실제 배포 후 확인한다. 첫 Pages run 48223696254 및 content run 48223696277 결과를 실제로 확인해야 한다. 3E Issue #18/branch art-content-3e-streamlined는 C13 정책 및 최초 10장 큐 등록 준비 범위. 작성 GPT, 공용 문서 점유 조정, 기존 PERF 작업 비중복. 10장 해시/시각 확인 및 사용자 상시 공급 승인 근거를 사용한다. 배포 성공과 새 head CI 이전에는 큐를 main에 통합하지 않는다. 실제 카탈로그 발행·앱 다운로드 확인을 별도 보고한다. Windows 접근 및 예약 자동화 파일 전달은 미검증.

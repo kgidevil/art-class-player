@@ -1,4 +1,235 @@
 {
   "schema": 1,
-  "items": []
+  "items": [
+    {
+      "id": "ai-3c72b3ff22b09d898b9008c5",
+      "title": "한쪽 다리에 체중을 실은 서기",
+      "category": "크로키",
+      "tag": "서기·무게중심",
+      "level": "기초",
+      "author": "SAI COMPANY · AI 생성",
+      "generator": "ChatGPT",
+      "kind": "generated",
+      "license": "SAI-AI-GENERATED",
+      "publicationApproved": true,
+      "source": "https://github.com/kgidevil/art-class-player/blob/main/content/generated-assets/ai-3c72b3ff22b09d898b9008c5-3c72b3ff22b09d898b9008c52b213d040e5ac64b983e47c405438b0553fae7fa.webp",
+      "image": "https://raw.githubusercontent.com/kgidevil/art-class-player/main/content/generated-assets/ai-3c72b3ff22b09d898b9008c5-3c72b3ff22b09d898b9008c52b213d040e5ac64b983e47c405438b0553fae7fa.webp",
+      "added": "2026-12-09",
+      "sha256": "3c72b3ff22b09d898b9008c52b213d040e5ac64b983e47c405438b0553fae7fa",
+      "review": {
+        "date": "2026-12-09",
+        "visual": true,
+        "note": "ChatGPT 생성 성인 스포츠웨어 전신 자세 참고 이미지. 원본 및 WebP 확인, 사용자 콘텐츠 공급 승인(Issue #18).",
+        "width": 1086,
+        "height": 1448
+      }
+    },
+    {
+      "id": "ai-64e06b2d7c27eecfa122d155",
+      "title": "걸음을 내딛는 자세",
+      "category": "크로키",
+      "tag": "걷기·동세",
+      "level": "중급",
+      "author": "SAI COMPANY · AI 생성",
+      "generator": "ChatGPT",
+      "kind": "generated",
+      "license": "SAI-AI-GENERATED",
+      "publicationApproved": true,
+      "source": "https://github.com/kgidevil/art-class-player/blob/main/content/generated-assets/ai-64e06b2d7c27eecfa122d155-64e06b2d7c27eecfa122d1555fc1989964a8df6772102667855b82a543adca10.webp",
+      "image": "https://raw.githubusercontent.com/kgidevil/art-class-player/main/content/generated-assets/ai-64e06b2d7c27eecfa122d155-64e06b2d7c27eecfa122d1555fc1989964a8df6772102667855b82a543adca10.webp",
+      "added": "2026-12-09",
+      "sha256": "64e06b2d7c27eecfa122d1555fc1989964a8df6772102667855b82a543adca10",
+      "review": {
+        "date": "2026-12-09",
+        "visual": true,
+        "note": "ChatGPT 생성 성인 스포츠웨어 전신 자세 참고 이미지. 원본 및 WebP 확인, 사용자 콘텐츠 공급 승인(Issue #18).",
+        "width": 1086,
+        "height": 1448
+      }
+    },
+    {
+      "id": "ai-6ac7266dfabc6e3692493a1a",
+      "title": "바닥에 앉아 한쪽 무릎을 세운 자세",
+      "category": "크로키",
+      "tag": "앉기·단축",
+      "level": "중급",
+      "author": "SAI COMPANY · AI 생성",
+      "generator": "ChatGPT",
+      "kind": "generated",
+      "license": "SAI-AI-GENERATED",
+      "publicationApproved": true,
+      "source": "https://github.com/kgidevil/art-class-player/blob/main/content/generated-assets/ai-6ac7266dfabc6e3692493a1a-6ac7266dfabc6e3692493a1aaccf270f367ed1335155deac7dfce452c44b88ed.webp",
+      "image": "https://raw.githubusercontent.com/kgidevil/art-class-player/main/content/generated-assets/ai-6ac7266dfabc6e3692493a1a-6ac7266dfabc6e3692493a1aaccf270f367ed1335155deac7dfce452c44b88ed.webp",
+      "added": "2026-12-09",
+      "sha256": "6ac7266dfabc6e3692493a1aaccf270f367ed1335155deac7dfce452c44b88ed",
+      "review": {
+        "date": "2026-12-09",
+        "visual": true,
+        "note": "ChatGPT 생성 성인 스포츠웨어 전신 자세 참고 이미지. 원본 및 WebP 확인, 사용자 콘텐츠 공급 승인(Issue #18).",
+        "width": 1086,
+        "height": 1448
+      }
+    },
+    {
+      "id": "ai-32caa8f7b6d30052aad65891",
+      "title": "양발로 웅크린 자세",
+      "category": "크로키",
+      "tag": "웅크리기·단축",
+      "level": "고급",
+      "author": "SAI COMPANY · AI 생성",
+      "generator": "ChatGPT",
+      "kind": "generated",
+      "license": "SAI-AI-GENERATED",
+      "publicationApproved": true,
+      "source": "https://github.com/kgidevil/art-class-player/blob/main/content/generated-assets/ai-32caa8f7b6d30052aad65891-32caa8f7b6d30052aad65891871e68b6191dae7fc12988efe00a5e9e7ab2a28d.webp",
+      "image": "https://raw.githubusercontent.com/kgidevil/art-class-player/main/content/generated-assets/ai-32caa8f7b6d30052aad65891-32caa8f7b6d30052aad65891871e68b6191dae7fc12988efe00a5e9e7ab2a28d.webp",
+      "added": "2026-12-09",
+      "sha256": "32caa8f7b6d30052aad65891871e68b6191dae7fc12988efe00a5e9e7ab2a28d",
+      "review": {
+        "date": "2026-12-09",
+        "visual": true,
+        "note": "ChatGPT 생성 성인 스포츠웨어 전신 자세 참고 이미지. 원본 및 WebP 확인, 사용자 콘텐츠 공급 승인(Issue #18).",
+        "width": 1086,
+        "height": 1448
+      }
+    },
+    {
+      "id": "ai-3e7911545df2e519f538459c",
+      "title": "한쪽 무릎을 꿇고 팔을 뻗는 자세",
+      "category": "크로키",
+      "tag": "무릎·동세",
+      "level": "중급",
+      "author": "SAI COMPANY · AI 생성",
+      "generator": "ChatGPT",
+      "kind": "generated",
+      "license": "SAI-AI-GENERATED",
+      "publicationApproved": true,
+      "source": "https://github.com/kgidevil/art-class-player/blob/main/content/generated-assets/ai-3e7911545df2e519f538459c-3e7911545df2e519f538459ca8f6ddfe0fc272eb0e71c05b031bef944324c1db.webp",
+      "image": "https://raw.githubusercontent.com/kgidevil/art-class-player/main/content/generated-assets/ai-3e7911545df2e519f538459c-3e7911545df2e519f538459ca8f6ddfe0fc272eb0e71c05b031bef944324c1db.webp",
+      "added": "2026-12-09",
+      "sha256": "3e7911545df2e519f538459ca8f6ddfe0fc272eb0e71c05b031bef944324c1db",
+      "review": {
+        "date": "2026-12-09",
+        "visual": true,
+        "note": "ChatGPT 생성 성인 스포츠웨어 전신 자세 참고 이미지. 원본 및 WebP 확인, 사용자 콘텐츠 공급 승인(Issue #18).",
+        "width": 1086,
+        "height": 1448
+      }
+    },
+    {
+      "id": "ai-0b219de003c481e4094ce8e7",
+      "title": "팔로 지지하며 옆으로 기대 누운 자세",
+      "category": "크로키",
+      "tag": "누운 자세·단축",
+      "level": "고급",
+      "author": "SAI COMPANY · AI 생성",
+      "generator": "ChatGPT",
+      "kind": "generated",
+      "license": "SAI-AI-GENERATED",
+      "publicationApproved": true,
+      "source": "https://github.com/kgidevil/art-class-player/blob/main/content/generated-assets/ai-0b219de003c481e4094ce8e7-0b219de003c481e4094ce8e72fbb7300c05540a4261b9b051add5fc4127c71eb.webp",
+      "image": "https://raw.githubusercontent.com/kgidevil/art-class-player/main/content/generated-assets/ai-0b219de003c481e4094ce8e7-0b219de003c481e4094ce8e72fbb7300c05540a4261b9b051add5fc4127c71eb.webp",
+      "added": "2026-12-09",
+      "sha256": "0b219de003c481e4094ce8e72fbb7300c05540a4261b9b051add5fc4127c71eb",
+      "review": {
+        "date": "2026-12-09",
+        "visual": true,
+        "note": "ChatGPT 생성 성인 스포츠웨어 전신 자세 참고 이미지. 원본 및 WebP 확인, 사용자 콘텐츠 공급 승인(Issue #18).",
+        "width": 1448,
+        "height": 1086
+      }
+    },
+    {
+      "id": "ai-c7f98ce82c38eaac05d00d82",
+      "title": "측면 런지 자세",
+      "category": "크로키",
+      "tag": "런지·무게중심",
+      "level": "중급",
+      "author": "SAI COMPANY · AI 생성",
+      "generator": "ChatGPT",
+      "kind": "generated",
+      "license": "SAI-AI-GENERATED",
+      "publicationApproved": true,
+      "source": "https://github.com/kgidevil/art-class-player/blob/main/content/generated-assets/ai-c7f98ce82c38eaac05d00d82-c7f98ce82c38eaac05d00d82157ddcc367715376371ffb6251d09b8e293e97b5.webp",
+      "image": "https://raw.githubusercontent.com/kgidevil/art-class-player/main/content/generated-assets/ai-c7f98ce82c38eaac05d00d82-c7f98ce82c38eaac05d00d82157ddcc367715376371ffb6251d09b8e293e97b5.webp",
+      "added": "2026-12-09",
+      "sha256": "c7f98ce82c38eaac05d00d82157ddcc367715376371ffb6251d09b8e293e97b5",
+      "review": {
+        "date": "2026-12-09",
+        "visual": true,
+        "note": "ChatGPT 생성 성인 스포츠웨어 전신 자세 참고 이미지. 원본 및 WebP 확인, 사용자 콘텐츠 공급 승인(Issue #18).",
+        "width": 1086,
+        "height": 1448
+      }
+    },
+    {
+      "id": "ai-8a798d67315c2f41ee3b5d81",
+      "title": "양팔을 머리 위로 뻗는 스트레칭",
+      "category": "크로키",
+      "tag": "스트레칭·곡선",
+      "level": "기초",
+      "author": "SAI COMPANY · AI 생성",
+      "generator": "ChatGPT",
+      "kind": "generated",
+      "license": "SAI-AI-GENERATED",
+      "publicationApproved": true,
+      "source": "https://github.com/kgidevil/art-class-player/blob/main/content/generated-assets/ai-8a798d67315c2f41ee3b5d81-8a798d67315c2f41ee3b5d819c75187e78cff77c34736ed93061c732dfc48c0d.webp",
+      "image": "https://raw.githubusercontent.com/kgidevil/art-class-player/main/content/generated-assets/ai-8a798d67315c2f41ee3b5d81-8a798d67315c2f41ee3b5d819c75187e78cff77c34736ed93061c732dfc48c0d.webp",
+      "added": "2026-12-09",
+      "sha256": "8a798d67315c2f41ee3b5d819c75187e78cff77c34736ed93061c732dfc48c0d",
+      "review": {
+        "date": "2026-12-09",
+        "visual": true,
+        "note": "ChatGPT 생성 성인 스포츠웨어 전신 자세 참고 이미지. 원본 및 WebP 확인, 사용자 콘텐츠 공급 승인(Issue #18).",
+        "width": 1086,
+        "height": 1448
+      }
+    },
+    {
+      "id": "ai-776d26db7bd73ef3a4dedf06",
+      "title": "큐브에 앉은 자세",
+      "category": "크로키",
+      "tag": "앉기·비례",
+      "level": "중급",
+      "author": "SAI COMPANY · AI 생성",
+      "generator": "ChatGPT",
+      "kind": "generated",
+      "license": "SAI-AI-GENERATED",
+      "publicationApproved": true,
+      "source": "https://github.com/kgidevil/art-class-player/blob/main/content/generated-assets/ai-776d26db7bd73ef3a4dedf06-776d26db7bd73ef3a4dedf069cfe98873afa97cf8cd13e4fa098fb5f81d4193d.webp",
+      "image": "https://raw.githubusercontent.com/kgidevil/art-class-player/main/content/generated-assets/ai-776d26db7bd73ef3a4dedf06-776d26db7bd73ef3a4dedf069cfe98873afa97cf8cd13e4fa098fb5f81d4193d.webp",
+      "added": "2026-12-09",
+      "sha256": "776d26db7bd73ef3a4dedf069cfe98873afa97cf8cd13e4fa098fb5f81d4193d",
+      "review": {
+        "date": "2026-12-09",
+        "visual": true,
+        "note": "ChatGPT 생성 성인 스포츠웨어 전신 자세 참고 이미지. 원본 및 WebP 확인, 사용자 콘텐츠 공급 승인(Issue #18).",
+        "width": 1086,
+        "height": 1448
+      }
+    },
+    {
+      "id": "ai-50e2617a26ab79affae1a267",
+      "title": "한 발로 균형을 잡는 자세",
+      "category": "크로키",
+      "tag": "균형·동세",
+      "level": "고급",
+      "author": "SAI COMPANY · AI 생성",
+      "generator": "ChatGPT",
+      "kind": "generated",
+      "license": "SAI-AI-GENERATED",
+      "publicationApproved": true,
+      "source": "https://github.com/kgidevil/art-class-player/blob/main/content/generated-assets/ai-50e2617a26ab79affae1a267-50e2617a26ab79affae1a2678647950f4e0bb7228cb738c8a47d834e1da4207b.webp",
+      "image": "https://raw.githubusercontent.com/kgidevil/art-class-player/main/content/generated-assets/ai-50e2617a26ab79affae1a267-50e2617a26ab79affae1a2678647950f4e0bb7228cb738c8a47d834e1da4207b.webp",
+      "added": "2026-12-09",
+      "sha256": "50e2617a26ab79affae1a2678647950f4e0bb7228cb738c8a47d834e1da4207b",
+      "review": {
+        "date": "2026-12-09",
+        "visual": true,
+        "note": "ChatGPT 생성 성인 스포츠웨어 전신 자세 참고 이미지. 원본 및 WebP 확인, 사용자 콘텐츠 공급 승인(Issue #18).",
+        "width": 1086,
+        "height": 1448
+      }
+    }
+  ]
 }

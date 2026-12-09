@@ -14,3 +14,6 @@ Run 45968728800: audit found 0 vulnerabilities; content unit tests 5/5 and catal
 
 ## Final live publication verification
 Run 45968867449 succeeded; bot commit 26fd3f2f published 2 verified images (pose-seated-neck and animal-reclining-chair), catalog v4 / 28 items with SHA256. Run 45968867578 build and Windows browser jobs passed; deployment alone failed at configure-pages. Weekly ChatGPT curation is scheduled; future unattended runs not yet demonstrated.
+
+## 2026-12-09 콘텐츠 운영 간소화
+AGENTS.md C13에 따라 공개 교육용 자료(검토된 Commons 자료 및 ChatGPT 생성 자료)의 상시 공급을 승인받았다. 기존 Commons 큐와 생성 큐를 사용하며, 내용 검증과 자동 검사만 통과하면 매번 별도 Gemini 검토·사용자 승인·앱 배포·실기기 검증을 요구하지 않는다. 앱의 새로운 호환 코드 배포가 필요한 첫 생성 자료팩은 별도 확인한다. 게시 성공은 실제 카탈로그 버전/개수로 확인하며 자동화는 각 실행의 결과를 기록한다.
